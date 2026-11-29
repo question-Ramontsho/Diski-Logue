@@ -94,7 +94,12 @@
         {
           "player": "Keane Lewis-Potter",
           "goals": 4,
-          "share": 1.0
+          "share": 0.5
+        },
+        {
+          "player": "Kevin Schade",
+          "goals": 4,
+          "share": 0.5
         }
       ]
     },
@@ -187,12 +192,7 @@
         {
           "player": "Thierno Barry",
           "goals": 6,
-          "share": 0.6667
-        },
-        {
-          "player": "Kiernan Dewsbury Hall",
-          "goals": 3,
-          "share": 0.3333
+          "share": 1.0
         }
       ]
     },
@@ -259,13 +259,13 @@
       "scorers": [
         {
           "player": "Dominic Calvert-Lewin",
-          "goals": 4,
-          "share": 0.5
+          "goals": 5,
+          "share": 0.5556
         },
         {
           "player": "Noah Okafor",
           "goals": 4,
-          "share": 0.5
+          "share": 0.4444
         }
       ]
     },
