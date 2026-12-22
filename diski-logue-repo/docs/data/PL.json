@@ -1,7 +1,7 @@
 {
   "competition": "PL",
-  "league_avg_goals": 1.4182,
-  "generated_at_last_match": "2026-12-20T16:30:00Z",
+  "league_avg_goals": 1.4156,
+  "generated_at_last_match": "2026-12-21T20:00:00Z",
   "teams": [
     {
       "id": "1044",
@@ -13,8 +13,8 @@
         "ga_avg": 1.26,
         "matches_considered": 10
       },
-      "attack": 0.9695,
-      "defense": 0.9695,
+      "attack": 0.9713,
+      "defense": 0.9713,
       "scorers": [
         {
           "player": "Evanilson",
@@ -38,8 +38,8 @@
         "ga_avg": 1.143,
         "matches_considered": 10
       },
-      "attack": 1.2339,
-      "defense": 0.617,
+      "attack": 1.2362,
+      "defense": 0.6181,
       "scorers": [
         {
           "player": "Kai Havertz",
@@ -56,25 +56,25 @@
     {
       "id": "58",
       "name": "Aston Villa FC",
-      "elo": 1522.2,
+      "elo": 1542.6,
       "form": {
-        "ppg": 1.865,
-        "gf_avg": 2.755,
-        "ga_avg": 1.389,
+        "ppg": 2.109,
+        "gf_avg": 2.642,
+        "ga_avg": 1.107,
         "matches_considered": 10
       },
-      "attack": 1.2692,
-      "defense": 1.0812,
+      "attack": 1.2804,
+      "defense": 1.0155,
       "scorers": [
         {
           "player": "Nicolas Jackson",
           "goals": 9,
-          "share": 0.6
+          "share": 0.5294
         },
         {
           "player": "Alysson",
-          "goals": 6,
-          "share": 0.4
+          "goals": 8,
+          "share": 0.4706
         }
       ]
     },
@@ -88,8 +88,8 @@
         "ga_avg": 1.275,
         "matches_considered": 10
       },
-      "attack": 1.278,
-      "defense": 0.7492,
+      "attack": 1.2804,
+      "defense": 0.7506,
       "scorers": [
         {
           "player": "Keane Lewis-Potter",
@@ -108,8 +108,8 @@
         "ga_avg": 0.524,
         "matches_considered": 10
       },
-      "attack": 1.4102,
-      "defense": 0.4848,
+      "attack": 1.4128,
+      "defense": 0.4857,
       "scorers": [
         {
           "player": "Pascal Gro\u00df",
@@ -121,15 +121,15 @@
     {
       "id": "61",
       "name": "Chelsea FC",
-      "elo": 1507.4,
+      "elo": 1487.1,
       "form": {
-        "ppg": 1.562,
-        "gf_avg": 2.092,
-        "ga_avg": 1.675,
+        "ppg": 1.217,
+        "gf_avg": 1.595,
+        "ga_avg": 1.761,
         "matches_considered": 10
       },
-      "attack": 1.4102,
-      "defense": 1.2692,
+      "attack": 1.3245,
+      "defense": 1.2804,
       "scorers": [
         {
           "player": "Morgan Rogers",
@@ -153,8 +153,8 @@
         "ga_avg": 2.454,
         "matches_considered": 10
       },
-      "attack": 0.7492,
-      "defense": 1.4983,
+      "attack": 0.7506,
+      "defense": 1.5011,
       "scorers": []
     },
     {
@@ -167,8 +167,8 @@
         "ga_avg": 2.357,
         "matches_considered": 10
       },
-      "attack": 0.9695,
-      "defense": 1.6746,
+      "attack": 0.9713,
+      "defense": 1.6777,
       "scorers": []
     },
     {
@@ -181,8 +181,8 @@
         "ga_avg": 1.878,
         "matches_considered": 10
       },
-      "attack": 0.7932,
-      "defense": 1.0136,
+      "attack": 0.7947,
+      "defense": 1.0155,
       "scorers": [
         {
           "player": "Thierno Barry",
@@ -201,8 +201,8 @@
         "ga_avg": 1.671,
         "matches_considered": 10
       },
-      "attack": 0.661,
-      "defense": 1.0136,
+      "attack": 0.6623,
+      "defense": 1.0155,
       "scorers": []
     },
     {
@@ -215,8 +215,8 @@
         "ga_avg": 0.968,
         "matches_considered": 10
       },
-      "attack": 0.9695,
-      "defense": 0.7051,
+      "attack": 0.9713,
+      "defense": 0.7064,
       "scorers": [
         {
           "player": "Oliver McBurnie",
@@ -235,8 +235,8 @@
         "ga_avg": 2.525,
         "matches_considered": 10
       },
-      "attack": 0.7932,
-      "defense": 1.5424,
+      "attack": 0.7947,
+      "defense": 1.5453,
       "scorers": []
     },
     {
@@ -249,8 +249,8 @@
         "ga_avg": 0.61,
         "matches_considered": 10
       },
-      "attack": 0.9695,
-      "defense": 0.5288,
+      "attack": 0.9713,
+      "defense": 0.5298,
       "scorers": [
         {
           "player": "Dominic Calvert-Lewin",
@@ -269,8 +269,8 @@
         "ga_avg": 0.977,
         "matches_considered": 10
       },
-      "attack": 1.0136,
-      "defense": 0.7051,
+      "attack": 1.0155,
+      "defense": 0.7064,
       "scorers": [
         {
           "player": "Alexander Isak",
@@ -289,8 +289,8 @@
         "ga_avg": 1.535,
         "matches_considered": 10
       },
-      "attack": 1.4102,
-      "defense": 0.9254,
+      "attack": 1.4128,
+      "defense": 0.9272,
       "scorers": [
         {
           "player": "Erling Haaland",
@@ -314,8 +314,8 @@
         "ga_avg": 2.561,
         "matches_considered": 10
       },
-      "attack": 0.9254,
-      "defense": 1.5424,
+      "attack": 0.9272,
+      "defense": 1.5453,
       "scorers": [
         {
           "player": "Bruno Fernandes",
@@ -339,8 +339,8 @@
         "ga_avg": 0.776,
         "matches_considered": 10
       },
-      "attack": 1.1017,
-      "defense": 0.9254,
+      "attack": 1.1038,
+      "defense": 0.9272,
       "scorers": [
         {
           "player": "Harvey Barnes",
@@ -359,8 +359,8 @@
         "ga_avg": 1.264,
         "matches_considered": 10
       },
-      "attack": 0.7492,
-      "defense": 0.9254,
+      "attack": 0.7506,
+      "defense": 0.9272,
       "scorers": [
         {
           "player": "Liam Delap",
@@ -379,8 +379,8 @@
         "ga_avg": 1.382,
         "matches_considered": 10
       },
-      "attack": 0.617,
-      "defense": 1.1017,
+      "attack": 0.6181,
+      "defense": 1.1038,
       "scorers": []
     },
     {
@@ -393,8 +393,8 @@
         "ga_avg": 1.054,
         "matches_considered": 10
       },
-      "attack": 0.7492,
-      "defense": 0.7492,
+      "attack": 0.7506,
+      "defense": 0.7506,
       "scorers": []
     }
   ]
